@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature Request / Idea
+    url: https://github.com/iamteedoh/txt2md/discussions/categories/ideas
+    about: Propose new features or enhancements in GitHub Discussions (unsolicited feature PRs are not accepted).
+  - name: Question / Support
+    url: https://github.com/iamteedoh/txt2md/discussions/categories/q-a
+    about: Ask usage questions or get help in GitHub Discussions.
+  - name: Security Vulnerability
+    url: https://github.com/iamteedoh/txt2md/security/advisories/new
+    about: Report security vulnerabilities privately — never open a public issue.
