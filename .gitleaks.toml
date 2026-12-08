@@ -1,0 +1,8 @@
+## Author: Tito Valentin
+## Name of Program: txt2md Gitleaks Configuration
+## Date Created: 2026-12-08
+## Description: Extends the default Gitleaks rules for repository history scans.
+title = "txt2md gitleaks configuration"
+
+[extend]
+useDefault = true
